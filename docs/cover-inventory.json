@@ -1,0 +1,10 @@
+{
+  "rows": 271360,
+  "S_valid": 271360,
+  "M_valid": 271360,
+  "L_valid": 271360,
+  "isbn_repairs": 3,
+  "shifted_rows": 3,
+  "distinct_normalized_isbns": 271044,
+  "slots": 814080
+}
