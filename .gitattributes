@@ -4,3 +4,5 @@
 *.csv text eol=lf
 *.ipynb -text
 *.js text eol=lf
+
+Notebook/*.ipynb linguist-documentation=true
