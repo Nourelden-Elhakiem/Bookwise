@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 412" role="img">
+<title>How Bookwise ranks titles</title>
+<desc>Books and explicit ratings are resolved to works. Sparse collaborative and metadata indexes feed the ranker. Streamlit shows the results. Evaluation uses a separate reader split.</desc>
+<defs>
+<marker id="tip" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path fill="#99713e" d="M0 0L6 3L0 6Z"/></marker>
+</defs>
+<rect width="1060" height="412" fill="#f5f0e6" rx="14"/>
+<g stroke="#99713e" stroke-width="2" fill="none" marker-end="url(#tip)">
+<path d="M229 160H257V89H290"/><path d="M229 160H257V232H290"/>
+<path d="M531 89H561V160H587"/><path d="M531 232H561V160H587"/>
+<path d="M803 160H842"/>
+<path d="M130 224V345H290" stroke-dasharray="6 5"/>
+</g>
+<g fill="#fffdf8" stroke="#cbbda8">
+<rect x="30" y="96" width="199" height="128" rx="10"/>
+<rect x="295" y="35" width="236" height="108" rx="10"/>
+<rect x="295" y="178" width="236" height="108" rx="10"/>
+<rect x="592" y="96" width="211" height="128" rx="10" fill="#193b32" stroke="none"/>
+<rect x="847" y="96" width="183" height="128" rx="10"/>
+<rect x="295" y="313" width="735" height="64" rx="10" fill="#e3eadd" stroke="none"/>
+</g>
+<g text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#314b41">
+<g font-family="Georgia, serif" font-size="23" fill="#193b32">
+<text x="130" y="136">Book-Crossing</text>
+<text x="413" y="76">Reader index</text>
+<text x="413" y="219">Metadata index</text>
+<text x="698" y="136" fill="#f9f5e9">Rank candidates</text>
+<text x="938" y="136">Streamlit</text>
+</g>
+<text x="130" y="168">Resolve editions</text><text x="130" y="193">Average scores</text>
+<text x="413" y="111">Sparse cosine KNN</text>
+<text x="413" y="254">TF-IDF + field matches</text>
+<text x="698" y="168" fill="#f9f5e9">Blend or isolate</text><text x="698" y="193" fill="#f9f5e9">Fill by popularity</text>
+<text x="938" y="168">Search &amp; select</text><text x="938" y="193">See matches</text>
+<text x="662" y="351">Offline evaluation  ·  Hold out readers, fit on the rest and compare four rankings</text>
+</g></svg>
