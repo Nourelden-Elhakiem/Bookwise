@@ -153,7 +153,7 @@ URL format checks cannot establish live availability. In a separate [gallery sam
 
 The runtime uses Streamlit, pandas, NumPy, SciPy, scikit-learn, PyArrow and Pillow. The URL audit uses Requests and Pillow. The [exploratory notebook](Notebook/Final%20Project%20%28Book%20Recommendation%29.ipynb) also uses Jupyter, Matplotlib and Seaborn. Its title-level overlap examples are in-sample diagnostics. Launch it from the project root with `python -m pip install jupyterlab matplotlib seaborn` followed by `python -m jupyterlab Notebook`.
 
-## Tests and deployment
+## Tests
 
 ```bash
 python -m pip install -r requirements-dev.txt
@@ -163,9 +163,7 @@ python -m ruff check .
 python -m ruff format --check .
 ```
 
-For [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy), use **Create app** and select the GitHub repository `Nourelden-Elhakiem/Personalized-Book-Recommendation-Engine` after the desired revision is on GitHub. Choose the branch containing this code, set the entry point to `app.py` and select Python 3.12 under **Advanced settings**. Keep `requirements.txt`, `Dataset/`, `assets/`, `docs/` and `.streamlit/config.toml` in the repository. No secrets or prebuilt index are needed. Select **Deploy** and check the first catalog load in the logs.
 
-For an existing deployment, confirm its linked repository, branch and entry point before publishing. Cloud restarts may rebuild the local index.
 
 ---
 
