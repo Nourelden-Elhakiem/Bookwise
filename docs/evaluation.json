@@ -1,0 +1,49 @@
+{
+  "k": 10,
+  "seed": 2026,
+  "relevance": 7,
+  "works": 237423,
+  "pairs": 382367,
+  "train_readers": 54472,
+  "test_readers": 13618,
+  "train_pairs": 309290,
+  "test_pairs": 73077,
+  "queries": 4688,
+  "distinct_seeds": 3842,
+  "cold_queries": 1922,
+  "methods": {
+    "Popularity": {
+      "precision": 0.011390784982935227,
+      "recall": 0.018268314067086587,
+      "ndcg": 0.017670685931780235,
+      "coverage": 4.633081041011191e-05,
+      "unique_works": 11,
+      "popularity_fill_slots": 0
+    },
+    "Collaborative": {
+      "precision": 0.01309726962457345,
+      "recall": 0.025854626674328727,
+      "ndcg": 0.02653532257246781,
+      "coverage": 0.03382570349123716,
+      "unique_works": 8031,
+      "popularity_fill_slots": 19254
+    },
+    "Content": {
+      "precision": 0.01802474402730376,
+      "recall": 0.04119797525235565,
+      "ndcg": 0.03649171572853343,
+      "coverage": 0.11287027794274354,
+      "unique_works": 26798,
+      "popularity_fill_slots": 626
+    },
+    "Hybrid": {
+      "precision": 0.020541808873720098,
+      "recall": 0.044608364667644056,
+      "ndcg": 0.044705969429779426,
+      "coverage": 0.1012243969623836,
+      "unique_works": 24033,
+      "popularity_fill_slots": 406
+    }
+  },
+  "fingerprint": "617b4ce0b931654b898eaa1589ff0f6b9b920c557a7b10b10bc913f3b2b7a806"
+}

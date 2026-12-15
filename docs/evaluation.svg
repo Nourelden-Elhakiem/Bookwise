@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" role="img">
+<title>Bookwise ranking results. Each panel uses its own scale.</title>
+<rect width="1000" height="510" rx="16" fill="#f4f0e6"/>
+<g fill="#193b32" font-family="Arial, sans-serif">
+<text x="28" y="40" font-size="22" font-weight="600">Precision@10</text>
+<text x="28" y="80" font-size="17">Popularity</text>
+<rect x="165" y="66" width="118.6667" height="15" rx="2" fill="#917144"/>
+<text x="468" y="80" font-size="17" text-anchor="end">0.01139</text>
+<text x="28" y="119" font-size="17">Collaborative</text>
+<rect x="165" y="105" width="136.4444" height="15" rx="2" fill="#204d41"/>
+<text x="468" y="119" font-size="17" text-anchor="end">0.01310</text>
+<text x="28" y="158" font-size="17">Content</text>
+<rect x="165" y="144" width="187.7778" height="15" rx="2" fill="#568273"/>
+<text x="468" y="158" font-size="17" text-anchor="end">0.01802</text>
+<text x="28" y="197" font-size="17">Hybrid</text>
+<rect x="165" y="183" width="214.0000" height="15" rx="2" fill="#2e5a71"/>
+<text x="468" y="197" font-size="17" text-anchor="end">0.02054</text>
+<text x="520" y="40" font-size="22" font-weight="600">Recall@10</text>
+<text x="520" y="80" font-size="17">Popularity</text>
+<rect x="657" y="66" width="87.6387" height="15" rx="2" fill="#917144"/>
+<text x="960" y="80" font-size="17" text-anchor="end">0.01827</text>
+<text x="520" y="119" font-size="17">Collaborative</text>
+<rect x="657" y="105" width="124.0326" height="15" rx="2" fill="#204d41"/>
+<text x="960" y="119" font-size="17" text-anchor="end">0.02585</text>
+<text x="520" y="158" font-size="17">Content</text>
+<rect x="657" y="144" width="197.6393" height="15" rx="2" fill="#568273"/>
+<text x="960" y="158" font-size="17" text-anchor="end">0.04120</text>
+<text x="520" y="197" font-size="17">Hybrid</text>
+<rect x="657" y="183" width="214.0000" height="15" rx="2" fill="#2e5a71"/>
+<text x="960" y="197" font-size="17" text-anchor="end">0.04461</text>
+<text x="28" y="270" font-size="22" font-weight="600">NDCG@10</text>
+<text x="28" y="310" font-size="17">Popularity</text>
+<rect x="165" y="296" width="84.5866" height="15" rx="2" fill="#917144"/>
+<text x="468" y="310" font-size="17" text-anchor="end">0.01767</text>
+<text x="28" y="349" font-size="17">Collaborative</text>
+<rect x="165" y="335" width="127.0202" height="15" rx="2" fill="#204d41"/>
+<text x="468" y="349" font-size="17" text-anchor="end">0.02654</text>
+<text x="28" y="388" font-size="17">Content</text>
+<rect x="165" y="374" width="174.6797" height="15" rx="2" fill="#568273"/>
+<text x="468" y="388" font-size="17" text-anchor="end">0.03649</text>
+<text x="28" y="427" font-size="17">Hybrid</text>
+<rect x="165" y="413" width="214.0000" height="15" rx="2" fill="#2e5a71"/>
+<text x="468" y="427" font-size="17" text-anchor="end">0.04471</text>
+<text x="520" y="270" font-size="22" font-weight="600">Catalog coverage</text>
+<text x="520" y="310" font-size="17">Popularity</text>
+<rect x="657" y="296" width="0.0878" height="15" rx="2" fill="#917144"/>
+<text x="960" y="310" font-size="17" text-anchor="end">0.00005</text>
+<text x="520" y="349" font-size="17">Collaborative</text>
+<rect x="657" y="335" width="64.1329" height="15" rx="2" fill="#204d41"/>
+<text x="960" y="349" font-size="17" text-anchor="end">0.03383</text>
+<text x="520" y="388" font-size="17">Content</text>
+<rect x="657" y="374" width="214.0000" height="15" rx="2" fill="#568273"/>
+<text x="960" y="388" font-size="17" text-anchor="end">0.11287</text>
+<text x="520" y="427" font-size="17">Hybrid</text>
+<rect x="657" y="413" width="191.9196" height="15" rx="2" fill="#2e5a71"/>
+<text x="960" y="427" font-size="17" text-anchor="end">0.10122</text>
+<text x="28" y="486" font-size="16">Each scale runs from zero to the panel maximum.  ·  4,688 held-out readers</text></g></svg>
